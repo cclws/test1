@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Sokoban",
+  "description": "A modern, responsive Sokoban puzzle game featuring 3 levels, undo functionality, and an AI assistant powered by Gemini 2.5 Flash to provide context-aware hints.",
+  "requestFramePermissions": []
+}
